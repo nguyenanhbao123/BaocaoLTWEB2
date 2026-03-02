@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Scripts and logs
+update_brands_animalshop.sql
+update_brands.sql
+run.ps1
+add_brand_products.sql
+create_brands_table.sql
+test-order.ps1
+*.sql
+*.ps1
+*.log
+*.tmp
+*.txt
+
+# Do not ignore markdown files
+!README.md
